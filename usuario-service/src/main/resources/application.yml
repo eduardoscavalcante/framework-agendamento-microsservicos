@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: usuario-service
+  data:
+    mongodb:
+      # Conexão conceitual orientada ao banco NoSQL MongoDB exigido no relatório
+      uri: mongodb://localhost:27017/db_usuarios

@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        # Rota para o Microsserviço de Usuários
+        - id: usuario-service-route
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/usuarios/**
+        
+        # Rota para o Microsserviço de Reservas
+        - id: reserva-service-route
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/reservas/**

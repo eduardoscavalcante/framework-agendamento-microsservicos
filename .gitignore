@@ -1,0 +1,52 @@
+# ==========================================
+# Arquivos de Compilação e Artefatos (Maven)
+# ==========================================
+target/
+*.target
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+pom.xml.versionsBackup
+pom.xml.seed
+sonar-project.properties
+*.jar
+*.war
+*.ear
+
+# ==========================================
+# Configurações do IntelliJ IDEA
+# ==========================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ==========================================
+# Configurações do Eclipse IDE
+# ==========================================
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# ==========================================
+# Configurações do VS Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Arquivos do Sistema Operacional
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs e Arquivos de Runtime
+# ==========================================
+*.log
+logs/
+.mvn/
